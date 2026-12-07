@@ -17,11 +17,10 @@ user_wanted_stationary = input("Which stationary you want to buy?")
 
 if user_wanted_stationary not in inventry or inventry["pencil"] == 0:
     print("Out of stock")
-    exit()
+    
     
 prices = [20,10,80,30,40]
 markup = int(input("Enter the markup amount : "))
-
 new_price = list(map(lambda p : p+markup , prices))
 print(new_price)  
 
